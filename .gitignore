@@ -1,0 +1,7 @@
+/vendor/
+/node_modules/
+.env
+*.log
+
+config/koneksi.php
+sql/website_nanda.sql
